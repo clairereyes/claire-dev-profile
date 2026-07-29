@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claire Reyes — AI Automation Specialist</title>
+<meta name="description" content="AI Automation Specialist. I build AI agents, multi-channel outreach systems, and automation dashboards that ship to production.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">CR<span class="brand-dot">.</span></a>
+    <nav class="nav">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section id="top" class="hero">
+    <div class="glow glow-1" aria-hidden="true"></div>
+    <div class="glow glow-2" aria-hidden="true"></div>
+    <div class="wrap hero-inner reveal">
+      <div class="hero-top">
+        <div class="hero-photo-wrap">
+          <svg class="hero-network" viewBox="0 0 160 160" aria-hidden="true">
+            <g class="net-ring-rotate">
+              <circle cx="80" cy="80" r="68" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="2 7"/>
+            </g>
+            <g class="net-lines">
+              <line x1="148" y1="80" x2="128.1" y2="128.1"/>
+              <line x1="128.1" y1="128.1" x2="80" y2="148"/>
+              <line x1="80" y1="148" x2="31.9" y2="128.1"/>
+              <line x1="31.9" y1="128.1" x2="12" y2="80"/>
+              <line x1="12" y1="80" x2="31.9" y2="31.9"/>
+              <line x1="31.9" y1="31.9" x2="80" y2="12"/>
+              <line x1="80" y1="12" x2="128.1" y2="31.9"/>
+              <line x1="128.1" y1="31.9" x2="148" y2="80"/>
+            </g>
+            <g class="net-lines net-lines-cross">
+              <line x1="148" y1="80" x2="80" y2="148"/>
+              <line x1="80" y1="148" x2="12" y2="80"/>
+              <line x1="12" y1="80" x2="80" y2="12"/>
+              <line x1="80" y1="12" x2="148" y2="80"/>
+            </g>
+            <g class="net-nodes">
+              <circle class="net-node" cx="148" cy="80" r="3" style="animation-delay: 0s"/>
+              <circle class="net-node" cx="128.1" cy="128.1" r="3" style="animation-delay: 0.3s"/>
+              <circle class="net-node" cx="80" cy="148" r="3" style="animation-delay: 0.6s"/>
+              <circle class="net-node" cx="31.9" cy="128.1" r="3" style="animation-delay: 0.9s"/>
+              <circle class="net-node" cx="12" cy="80" r="3" style="animation-delay: 1.2s"/>
+              <circle class="net-node" cx="31.9" cy="31.9" r="3" style="animation-delay: 1.5s"/>
+              <circle class="net-node" cx="80" cy="12" r="3" style="animation-delay: 1.8s"/>
+              <circle class="net-node" cx="128.1" cy="31.9" r="3" style="animation-delay: 2.1s"/>
+            </g>
+          </svg>
+          <img class="hero-photo" src="assets/headshot.jpg" alt="Portrait of Claire Reyes" width="96" height="96">
+        </div>
+      </div>
+      <p class="eyebrow">AI Automation Specialist</p>
+      <h1>Claire Reyes</h1>
+      <p class="hero-lede">I build AI agents, multi-channel outreach systems, and automation dashboards that hold up in production &mdash; not demos.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">
+          View my work
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Selected Work</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Things I've built</h2>
+      <p class="section-lede reveal">I only take on large-scale builds &mdash; code and live demos stay protected, the write-ups below are what I can share.</p>
+
+      <!-- Featured build -->
+      <article class="featured reveal">
+        <div class="featured-copy">
+          <div class="case-meta">
+            <span class="case-index">01</span>
+            <span class="case-tag">Fintech / Collections Ops</span>
+          </div>
+          <h3>Multi-Channel Collections &amp; Outreach Platform</h3>
+
+          <p class="case-label">Problem</p>
+          <p>Collections teams were tracking overdue accounts entirely in Excel. Follow-up by phone, text, and email was manual, slow, and easy to lose track of at any real volume.</p>
+
+          <p class="case-label">Approach</p>
+          <p>Built a web application that checks account status automatically and triggers outreach across three channels: SMS via Twilio, AI voice calls (Twilio + Deepgram speech-to-text, with an LLM handling the conversation), and automated email. Replaced the spreadsheet with a live dashboard, layering in AI-assisted features on top &mdash; account prioritization, natural-language search, status summaries. Integrated with Hermes to reconcile delivery status against payment status.</p>
+
+          <p class="case-label">Result</p>
+          <p>One system now checks accounts, reaches out automatically across channels, and gives the team a live working view instead of a static file that goes stale the moment someone edits it.</p>
+
+          <div class="tag-row">
+            <span class="tag">Twilio</span>
+            <span class="tag">Deepgram</span>
+            <span class="tag">Voice AI</span>
+            <span class="tag">LLM</span>
+            <span class="tag">SMS Automation</span>
+            <span class="tag">Email Automation</span>
+            <span class="tag">Hermes API</span>
+            <span class="tag">Dashboard</span>
+          </div>
+        </div>
+
+        <div class="featured-visual" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-titlebar">
+              <span class="mock-dot mock-dot-red"></span>
+              <span class="mock-dot mock-dot-amber"></span>
+              <span class="mock-dot mock-dot-green"></span>
+              <span class="mock-titlebar-label">accounts-dashboard</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-stat-row">
+                <div class="mock-stat">
+                  <span class="mock-stat-label">Overdue accounts</span>
+                  <span class="mock-stat-bar"><span style="width: 62%"></span></span>
+                </div>
+                <div class="mock-stat">
+                  <span class="mock-stat-label">SMS sent</span>
+                  <span class="mock-stat-bar accent"><span style="width: 84%"></span></span>
+                </div>
+                <div class="mock-stat">
+                  <span class="mock-stat-label">Calls completed</span>
+                  <span class="mock-stat-bar accent"><span style="width: 47%"></span></span>
+                </div>
+                <div class="mock-stat">
+                  <span class="mock-stat-label">Emails sent</span>
+                  <span class="mock-stat-bar accent"><span style="width: 91%"></span></span>
+                </div>
+              </div>
+              <div class="mock-log">
+                <div class="mock-log-line"><span class="mock-log-tag">SMS</span> Reminder sent &middot; acct #4471</div>
+                <div class="mock-log-line"><span class="mock-log-tag">CALL</span> Voice agent completed &middot; acct #4402</div>
+                <div class="mock-log-line"><span class="mock-log-tag">MAIL</span> Follow-up queued &middot; acct #4389</div>
+                <div class="mock-log-line"><span class="mock-log-tag">SYNC</span> Hermes delivery status matched &middot; acct #4360</div>
+              </div>
+            </div>
+          </div>
+          <p class="mock-caption">Illustrative dashboard preview</p>
+        </div>
+      </article>
+
+      <!-- Featured build 2 -->
+      <article class="featured reveal">
+        <div class="featured-visual featured-visual-first" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-titlebar">
+              <span class="mock-dot mock-dot-red"></span>
+              <span class="mock-dot mock-dot-amber"></span>
+              <span class="mock-dot mock-dot-green"></span>
+              <span class="mock-titlebar-label">ops-platform</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-kanban">
+                <div class="kanban-col">
+                  <div class="kanban-col-head"><span>Backlog</span><span class="kanban-count">4</span></div>
+                  <div class="kanban-card"><span class="kanban-tag kanban-tag-slate"></span>Client intake form</div>
+                  <div class="kanban-card"><span class="kanban-tag kanban-tag-slate"></span>Auth refactor</div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kanban-col-head"><span>In Progress</span><span class="kanban-count">2</span></div>
+                  <div class="kanban-card"><span class="kanban-tag kanban-tag-accent"></span>Dashboard builder</div>
+                  <div class="kanban-card"><span class="kanban-tag kanban-tag-accent"></span>Cron job: nightly sync</div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kanban-col-head"><span>Review</span><span class="kanban-count">1</span></div>
+                  <div class="kanban-card"><span class="kanban-tag kanban-tag-blue"></span>Client dashboard v2</div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kanban-col-head"><span>Done</span><span class="kanban-count">3</span></div>
+                  <div class="kanban-card kanban-card-done"><span class="kanban-tag kanban-tag-green"></span>Role-based access</div>
+                  <div class="kanban-card kanban-card-done"><span class="kanban-tag kanban-tag-green"></span>Client dashboard v1</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="mock-caption">Illustrative platform preview</p>
+        </div>
+
+        <div class="featured-copy">
+          <div class="case-meta">
+            <span class="case-index">02</span>
+            <span class="case-tag">Internal Tooling / Ops Platform</span>
+          </div>
+          <h3>Company Operations Platform &mdash; Kanban to Client Dashboards</h3>
+
+          <p class="case-label">Problem</p>
+          <p>The company's own processes were split across disconnected tools: dev tasks tracked in one place, client dashboard requests handled ad hoc elsewhere &mdash; no single system traced a request from intake to delivery.</p>
+
+          <p class="case-label">Approach</p>
+          <p>Built a full internal platform on Next.js with Supabase handling auth and data, and Railway running the background and cron jobs. Covers both ends of the workflow in one authenticated system: a kanban board for the dev team's own task tracking, and a client-facing side that spins up custom, branded dashboards for clients on demand.</p>
+
+          <p class="case-label">Result</p>
+          <p>One platform now runs the whole pipeline &mdash; from a dev ticket on the kanban board to a live client dashboard &mdash; instead of duct-taped spreadsheets and disconnected tools.</p>
+
+          <div class="tag-row">
+            <span class="tag">Next.js</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">Auth</span>
+            <span class="tag">Railway</span>
+            <span class="tag">Cron Jobs</span>
+            <span class="tag">Kanban</span>
+            <span class="tag">Custom Dashboards</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Secondary work -->
+      <div class="case-grid">
+
+        <article class="case reveal">
+          <div class="case-meta">
+            <span class="case-index">03</span>
+            <span class="case-tag">Network Compliance</span>
+          </div>
+          <h3>Compliance Automation Framework</h3>
+          <p class="case-label">Problem</p>
+          <p>Enterprise network compliance validation and troubleshooting relied on manual, repetitive checks across large infrastructure.</p>
+          <p class="case-label">Approach</p>
+          <p>Built an AI agent framework using prompt engineering and API integrations to automate validation and troubleshooting end to end.</p>
+          <p class="case-label">Result</p>
+          <p><strong>~70% reduction</strong> in manual audit time.</p>
+          <div class="tag-row">
+            <span class="tag">AI Agents</span>
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">API Integration</span>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta">
+            <span class="case-index">04</span>
+            <span class="case-tag">Reporting</span>
+          </div>
+          <h3>Reporting Automation</h3>
+          <p class="case-label">Problem</p>
+          <p>Compliance reports for stakeholder presentations were assembled by hand from raw test data every week.</p>
+          <p class="case-label">Approach</p>
+          <p>Designed a macro-enabled tool that dynamically generates accurate compliance reports directly from structured test results.</p>
+          <p class="case-label">Result</p>
+          <p>Eliminated <strong>15+ hours/week</strong> of manual data processing.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Excel Automation</span>
+            <span class="tag">Reporting</span>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta">
+            <span class="case-index">05</span>
+            <span class="case-tag">Dev Tooling</span>
+          </div>
+          <h3>AI-Assisted Development Pipeline</h3>
+          <p class="case-label">Problem</p>
+          <p>Development involved a large volume of repetitive, boilerplate coding work that slowed delivery.</p>
+          <p class="case-label">Approach</p>
+          <p>Built Python automation pipelines integrating Claude Code and LLM APIs directly into the development workflow.</p>
+          <p class="case-label">Result</p>
+          <p>Reduced manual coding effort by <strong>60&ndash;80%</strong>.</p>
+          <div class="tag-row">
+            <span class="tag">Claude Code</span>
+            <span class="tag">Python</span>
+            <span class="tag">LLM APIs</span>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta">
+            <span class="case-index">06</span>
+            <span class="case-tag">Operations</span>
+          </div>
+          <h3>Operational Dashboards &amp; Agent Workflows</h3>
+          <p class="case-label">Problem</p>
+          <p>Small businesses needed reliable visibility into their own operational data without building an internal data team.</p>
+          <p class="case-label">Approach</p>
+          <p>Built and audited operational dashboards and AI agent workflows: data accuracy checks, automated reporting, integration pipelines connecting existing tools.</p>
+          <p class="case-label">Result</p>
+          <p>Self-updating dashboards replacing manual spreadsheets, with automation flagging data issues before they reached a report.</p>
+          <div class="tag-row">
+            <span class="tag">Airtable</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Dashboards</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Capabilities</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills-grid reveal">
+        <div class="skill-group">
+          <h3>AI &amp; Automation</h3>
+          <div class="tag-row">
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">AI Agent Frameworks</span>
+            <span class="tag">Claude Code</span>
+            <span class="tag">Cursor</span>
+            <span class="tag">Codex</span>
+            <span class="tag">Make / Integromat</span>
+            <span class="tag">n8n</span>
+            <span class="tag">Airtable</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Voice &amp; Messaging</h3>
+          <div class="tag-row">
+            <span class="tag">Twilio</span>
+            <span class="tag">Deepgram</span>
+            <span class="tag">SMS Automation</span>
+            <span class="tag">Voice AI Agents</span>
+            <span class="tag">Email Automation</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Engineering</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">pandas / numpy</span>
+            <span class="tag">Java</span>
+            <span class="tag">SQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Supabase / Firebase</span>
+            <span class="tag">Git</span>
+            <span class="tag">Playwright</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Integration</h3>
+          <div class="tag-row">
+            <span class="tag">REST APIs</span>
+            <span class="tag">Webhooks</span>
+            <span class="tag">Auth Patterns</span>
+            <span class="tag">JSON / XML</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Delivery</h3>
+          <div class="tag-row">
+            <span class="tag">Agile / SDLC</span>
+            <span class="tag">Jira</span>
+            <span class="tag">Monday.com</span>
+            <span class="tag">ClickUp</span>
+            <span class="tag">Technical Leadership</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <div class="eyebrow-row">
+          <span class="eyebrow-label">About</span>
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+        </div>
+        <h2 class="section-title">Who I am</h2>
+      </div>
+      <div class="about-copy reveal">
+        <p>8+ years in software engineering, spent the last several years moving from traditional development into AI-focused work: agent frameworks, prompt engineering, and automation that plugs directly into real business workflows. I've led engineering teams through technical transformations at Accenture, Atos, and Capgemini, and now focus on building AI systems &mdash; not prototypes, systems that run unattended in production and hold up under real use.</p>
+        <p>I care about output that's correct, not just plausible-looking. That means testing edge cases, building in fallbacks, and being upfront about what an AI system can and can't be trusted to decide on its own.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section alt">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Career</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Experience</h2>
+      <ul class="timeline reveal">
+        <li>
+          <span class="timeline-date">2021 &mdash; Present</span>
+          <span class="timeline-role">Lead Software Consultant</span>
+          <span class="timeline-org">Capgemini</span>
+        </li>
+        <li>
+          <span class="timeline-date">2021 &mdash; 2024</span>
+          <span class="timeline-role">Software Engineer</span>
+          <span class="timeline-org">Atos</span>
+        </li>
+        <li>
+          <span class="timeline-date">2017 &mdash; 2021</span>
+          <span class="timeline-role">Software Engineer</span>
+          <span class="timeline-org">Accenture</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <div class="glow glow-3" aria-hidden="true"></div>
+    <div class="wrap contact-inner reveal">
+      <div class="eyebrow-row eyebrow-row-center">
+        <span class="eyebrow-label">Get in touch</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title">Have a build worth automating?</h2>
+      <p class="section-lede">Accounts, outreach, dashboards, agents &mdash; if it's repetitive and it matters, I probably want to build it.</p>
+      <a class="btn btn-primary btn-lg" href="mailto:theclairereyes97@gmail.com">theclairereyes97@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Claire Reyes.</p>
+  </div>
+</footer>
+
+<script src="theme.js"></script>
+</body>
+</html>
