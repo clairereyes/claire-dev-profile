@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Pricing — Claire Reyes</title>
+<meta name="description" content="Typical pricing ranges for custom dashboard builds, what drives the price up, and how pricing works.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">CR<span class="brand-dot">.</span></a>
+    <nav class="nav">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#about">About</a>
+      <a href="services.html">Services</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero pricing-hero">
+    <div class="glow glow-1" aria-hidden="true"></div>
+    <div class="wrap hero-inner reveal">
+      <p class="eyebrow">Pricing</p>
+      <h1>What a custom dashboard costs</h1>
+      <p class="hero-lede">Typical ranges below, as a starting reference &mdash; final price and timeline get confirmed together once we've scoped what you actually need.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="note-box reveal">
+        <span class="note-box-label">Note</span>
+        <p>Every tier below includes automation by default &mdash; data syncing, scheduled updates, alerts. What changes between tiers is how much AI is layered on top. You'll also always see a working demo before we commit to the full build.</p>
+      </div>
+
+      <div class="pricing-grid reveal">
+
+        <article class="pricing-card">
+          <p class="pricing-card-type">Simple Dashboard</p>
+          <p class="pricing-card-price">$3,000&ndash;$10,000</p>
+          <p class="pricing-card-timeline">2&ndash;4 weeks</p>
+          <ul class="pricing-card-features">
+            <li>Basic charts &amp; visualizations</li>
+            <li>Single data source</li>
+            <li>No AI features</li>
+          </ul>
+        </article>
+
+        <article class="pricing-card pricing-card-highlight">
+          <p class="pricing-card-type">Mid-Complexity Dashboard</p>
+          <p class="pricing-card-price">$10,000&ndash;$40,000</p>
+          <p class="pricing-card-timeline">1&ndash;3 months</p>
+          <ul class="pricing-card-features">
+            <li>Everything in Simple, plus:</li>
+            <li>AI chatbot over your data</li>
+            <li>Summarization</li>
+            <li>Anomaly detection</li>
+          </ul>
+        </article>
+
+        <article class="pricing-card">
+          <p class="pricing-card-type">Advanced / Enterprise</p>
+          <p class="pricing-card-price">$40,000&ndash;$150,000+</p>
+          <p class="pricing-card-timeline">3&ndash;6+ months</p>
+          <ul class="pricing-card-features">
+            <li>Everything in Mid-Complexity, plus:</li>
+            <li>Multi-source data</li>
+            <li>Custom AI agents</li>
+            <li>Real-time updates</li>
+            <li>Role-based access (RBAC)</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">What Drives the Price Up</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Where the range comes from</h2>
+      <div class="driver-grid reveal">
+        <div class="driver-item">
+          <span class="driver-num">01</span>
+          <p>Number of data sources to integrate &mdash; APIs, databases, spreadsheets.</p>
+        </div>
+        <div class="driver-item">
+          <span class="driver-num">02</span>
+          <p>Real-time vs. batch-updated data.</p>
+        </div>
+        <div class="driver-item">
+          <span class="driver-num">03</span>
+          <p>Custom AI features &mdash; a simple "ask questions about your data" chatbot is cheaper than a full agentic system that takes actions.</p>
+        </div>
+        <div class="driver-item">
+          <span class="driver-num">04</span>
+          <p>User roles/permissions &mdash; multi-tenant, admin vs. viewer, etc.</p>
+        </div>
+        <div class="driver-item">
+          <span class="driver-num">05</span>
+          <p>Design polish &mdash; templated UI vs. fully custom branded UI.</p>
+        </div>
+        <div class="driver-item">
+          <span class="driver-num">06</span>
+          <p>Ongoing maintenance/hosting &mdash; often 15&ndash;20%/year of build cost, or a monthly retainer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">How Pricing Works</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Common pricing models</h2>
+      <div class="model-grid reveal">
+        <div class="model-card">
+          <h3>Fixed Price</h3>
+          <p>For a well-defined scope &mdash; you know the total cost upfront before we start building.</p>
+        </div>
+        <div class="model-card">
+          <h3>Time &amp; Materials</h3>
+          <p>Hourly or daily rate, used when requirements are likely to shift. Typical rates for this kind of work run <strong>$75&ndash;$200/hr</strong>, depending on region and seniority.</p>
+        </div>
+        <div class="model-card">
+          <h3>Retainer</h3>
+          <p>For ongoing dashboard iteration and support after the initial build ships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section">
+    <div class="glow glow-3" aria-hidden="true"></div>
+    <div class="wrap contact-inner reveal">
+      <div class="eyebrow-row eyebrow-row-center">
+        <span class="eyebrow-label">Ready to scope it?</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title">Let's start with scoping</h2>
+      <p class="section-lede">Message me on WhatsApp with a quick idea of what you need &mdash; we'll scope it, I'll show you a demo, and we go from there.</p>
+      <div class="hero-actions contact-actions">
+        <a class="btn btn-primary btn-lg" href="https://wa.me/639190885442?text=Hi%20Claire%2C%20I%27m%20interested%20in%20a%20custom%20dashboard%20build." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-6.9 12.02L0 16l4.1-1.07A8 8 0 1 0 8 0Zm0 14.5a6.47 6.47 0 0 1-3.3-.9l-.24-.14-2.44.64.65-2.38-.16-.25a6.5 6.5 0 1 1 5.49 3.03Zm3.56-4.87c-.2-.1-1.15-.57-1.33-.63-.18-.07-.31-.1-.44.1-.13.19-.5.63-.62.76-.11.13-.23.14-.42.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.36-.11-.19-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.11.13-.19.2-.32.06-.13.03-.24-.02-.34-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.33h-.38c-.13 0-.34.05-.52.24-.18.19-.68.66-.68 1.61s.7 1.87.79 2 1.37 2.1 3.33 2.94c.46.2.83.32 1.11.41.47.15.9.13 1.24.08.38-.06 1.15-.47 1.31-.92.16-.46.16-.85.11-.93-.05-.08-.18-.13-.38-.23Z"/></svg>
+          WhatsApp me
+        </a>
+        <a class="btn btn-ghost" href="mailto:theclairereyes97@gmail.com">theclairereyes97@gmail.com</a>
+      </div>
+      <a class="back-link" href="services.html">&larr; Back to services</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Claire Reyes.</p>
+  </div>
+</footer>
+
+<script src="theme.js"></script>
+</body>
+</html>
