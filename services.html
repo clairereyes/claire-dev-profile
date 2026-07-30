@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Services — Claire Reyes</title>
-<meta name="description" content="Custom dashboard builds, scoped around your process — how it works, and typical pricing.">
+<meta name="description" content="Turn your scattered spreadsheets into a dashboard that answers questions for you. Custom dashboard builds, scoped around your process.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,7 +22,6 @@
       <a href="index.html#work">Work</a>
       <a href="index.html#skills">Skills</a>
       <a href="index.html#about">About</a>
-      <a href="services.html">Services</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -35,15 +34,174 @@
 
   <section class="hero pricing-hero">
     <div class="glow glow-1" aria-hidden="true"></div>
+    <div class="glow glow-2" aria-hidden="true"></div>
     <div class="wrap hero-inner reveal">
       <p class="eyebrow">Services</p>
-      <h1>Custom dashboards, built around your process</h1>
-      <p class="hero-lede">I build dashboards around what you actually need, not a generic template. No commitment until you've seen it working.</p>
+      <h1>Turn scattered spreadsheets into a <span class="text-gradient">dashboard that answers questions</span> for you</h1>
+      <p class="hero-lede">Custom-built around your process, not a generic template. You see it working before you commit to anything.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/639190885442?text=Hi%20Claire%2C%20I%27d%20like%20to%20book%20a%20free%20scoping%20call." target="_blank" rel="noopener">
+          Book a free scoping call
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#demo">See it in action</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo" class="section">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Try It</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">See it work, not just a screenshot</h2>
+      <p class="section-lede reveal">Sample data below &mdash; filter it, ask it a question, get a feel for what this actually looks like day to day.</p>
+
+      <div class="demo-widget reveal">
+        <div class="mock-window">
+          <div class="mock-titlebar">
+            <span class="mock-dot mock-dot-red"></span>
+            <span class="mock-dot mock-dot-amber"></span>
+            <span class="mock-dot mock-dot-green"></span>
+            <span class="mock-titlebar-label">sample-dashboard</span>
+          </div>
+          <div class="mock-body">
+            <div class="demo-controls">
+              <label for="demo-filter">Channel</label>
+              <select id="demo-filter">
+                <option value="all">All channels</option>
+                <option value="sms">SMS</option>
+                <option value="call">Calls</option>
+                <option value="email">Email</option>
+              </select>
+            </div>
+            <div class="mock-stat-row" id="demo-stats"></div>
+            <div class="demo-ask">
+              <input type="text" id="demo-question" placeholder='Try: "how many accounts are overdue?"'>
+              <button id="demo-ask-btn" class="btn btn-primary btn-sm" type="button">Ask</button>
+            </div>
+            <p class="demo-answer" id="demo-answer" aria-live="polite">Ask a question above to see a sample answer.</p>
+          </div>
+        </div>
+        <p class="mock-caption">Sample data for demonstration &mdash; not connected to a real account</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Before / After</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">What actually changes</h2>
+      <div class="ba-grid reveal">
+        <div class="ba-card ba-before">
+          <p class="ba-label">Before</p>
+          <ul>
+            <li>2&ndash;3 spreadsheets, updated by hand</li>
+            <li>Hours a week reconciling numbers across tools</li>
+            <li>No one notices a problem until it's already late</li>
+          </ul>
+        </div>
+        <div class="ba-arrow" aria-hidden="true">&rarr;</div>
+        <div class="ba-card ba-after">
+          <p class="ba-label">After</p>
+          <ul>
+            <li>One dashboard, always up to date</li>
+            <li>Ask it a question in plain language, get an answer</li>
+            <li>Automation flags a problem before it becomes one</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Who This Is For</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Built for specific problems</h2>
+      <p class="section-lede reveal">Not "AI dashboards for any business" &mdash; these are the kinds of problems I actually build for.</p>
+      <div class="usecase-grid reveal">
+        <a class="usecase-card" href="index.html#work">
+          <p class="usecase-eyebrow">Collections &amp; Accounts Ops</p>
+          <p>Overdue accounts, manual follow-up by phone, text, and email, no single view of what's outstanding.</p>
+          <span class="usecase-link">See the build &rarr;</span>
+        </a>
+        <a class="usecase-card" href="index.html#work">
+          <p class="usecase-eyebrow">Operational Reporting &amp; Internal Tools</p>
+          <p>Dev tasks and client-facing reporting split across disconnected tools with no shared view.</p>
+          <span class="usecase-link">See the build &rarr;</span>
+        </a>
+        <a class="usecase-card" href="index.html#work">
+          <p class="usecase-eyebrow">Content Generation &amp; Creative Performance</p>
+          <p>Generating creative variations across tools and figuring out, after the fact, what actually worked.</p>
+          <span class="usecase-link">See the build &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">How It Works</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Built on real infrastructure, not a wrapper</h2>
+      <div class="credibility-grid reveal">
+        <div class="credibility-item">
+          <p class="credibility-title">Connects to what you already use</p>
+          <p>APIs, databases, spreadsheets &mdash; whatever your data already lives in, that's what it connects to.</p>
+        </div>
+        <div class="credibility-item">
+          <p class="credibility-title">Real infrastructure</p>
+          <p>Production tools like Next.js, Supabase, and Twilio &mdash; not a thin layer wrapped around a chat model.</p>
+        </div>
+        <div class="credibility-item">
+          <p class="credibility-title">Security basics</p>
+          <p>Role-based access, your data stays in your own systems where possible, nothing used to train a model.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">Proven Results</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Results from past builds</h2>
+      <div class="results-row reveal">
+        <div class="result-tile">
+          <p class="result-number text-gradient">~70%</p>
+          <p>reduction in manual audit time</p>
+        </div>
+        <div class="result-tile">
+          <p class="result-number text-gradient">15+ hrs</p>
+          <p>saved per week on manual reporting</p>
+        </div>
+        <div class="result-tile">
+          <p class="result-number text-gradient">60&ndash;80%</p>
+          <p>less manual coding effort</p>
+        </div>
+      </div>
+      <a class="back-link" href="index.html#work">See the full case studies &rarr;</a>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="eyebrow-row reveal">
+        <span class="eyebrow-label">How I Work</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title reveal">Scope, demo, build</h2>
       <div class="process-grid reveal">
         <div class="process-step">
           <span class="process-num">01</span>
@@ -64,7 +222,7 @@
 
       <div class="note-box reveal">
         <span class="note-box-label">Note</span>
-        <p>Every dashboard I build includes automation by default &mdash; data syncing, scheduled updates, alerts, all built in, not an add-on you pay extra for. And you'll always see a working demo before we commit to building the full thing.</p>
+        <p>Every dashboard I build includes automation by default &mdash; data syncing, scheduled updates, alerts, all built in, not an add-on you pay extra for.</p>
       </div>
 
       <div class="pricing-teaser reveal">
@@ -72,11 +230,27 @@
           <p class="pricing-teaser-label">Dashboards start at $3,000</p>
           <p>Final price depends on scope &mdash; see typical ranges and what drives the price up before you reach out.</p>
         </div>
-        <a class="btn btn-primary" href="pricing.html">
+        <a class="btn btn-ghost" href="pricing.html">
           I'm interested
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
+    </div>
+  </section>
+
+  <section class="section contact-section">
+    <div class="glow glow-3" aria-hidden="true"></div>
+    <div class="wrap contact-inner reveal">
+      <div class="eyebrow-row eyebrow-row-center">
+        <span class="eyebrow-label">Ready?</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="section-title">Book a free scoping call</h2>
+      <p class="section-lede">15 minutes on WhatsApp, no obligation &mdash; we figure out together if this makes sense.</p>
+      <a class="btn btn-primary btn-lg" href="https://wa.me/639190885442?text=Hi%20Claire%2C%20I%27d%20like%20to%20book%20a%20free%20scoping%20call." target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-6.9 12.02L0 16l4.1-1.07A8 8 0 1 0 8 0Zm0 14.5a6.47 6.47 0 0 1-3.3-.9l-.24-.14-2.44.64.65-2.38-.16-.25a6.5 6.5 0 1 1 5.49 3.03Zm3.56-4.87c-.2-.1-1.15-.57-1.33-.63-.18-.07-.31-.1-.44.1-.13.19-.5.63-.62.76-.11.13-.23.14-.42.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.36-.11-.19-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.11.13-.19.2-.32.06-.13.03-.24-.02-.34-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.33h-.38c-.13 0-.34.05-.52.24-.18.19-.68.66-.68 1.61s.7 1.87.79 2 1.37 2.1 3.33 2.94c.46.2.83.32 1.11.41.47.15.9.13 1.24.08.38-.06 1.15-.47 1.31-.92.16-.46.16-.85.11-.93-.05-.08-.18-.13-.38-.23Z"/></svg>
+        WhatsApp me
+      </a>
     </div>
   </section>
 
@@ -89,5 +263,7 @@
 </footer>
 
 <script src="theme.js"></script>
+<script src="demo.js"></script>
+<script src="protect.js"></script>
 </body>
 </html>

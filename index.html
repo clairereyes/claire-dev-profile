@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,7 +22,6 @@
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
-      <a href="services.html">Services</a>
       <a href="#contact">Contact</a>
     </nav>
     <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -74,7 +73,7 @@
         </div>
       </div>
       <p class="eyebrow">AI Automation Specialist</p>
-      <h1>Claire Reyes</h1>
+      <h1><span class="text-gradient">Claire Reyes</span></h1>
       <p class="hero-lede">I build AI agents, multi-channel outreach systems, and automation dashboards that hold up in production &mdash; not demos.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#work">
@@ -229,12 +228,65 @@
         </div>
       </article>
 
+      <!-- Featured build 3 -->
+      <article class="featured reveal">
+        <div class="featured-copy">
+          <div class="case-meta">
+            <span class="case-index">03</span>
+            <span class="case-tag">Content / Creative Ops</span>
+          </div>
+          <h3>Creative Generation &amp; Performance Suite</h3>
+
+          <p class="case-label">Problem</p>
+          <p>Creative teams needed to generate ad and content variations quickly and figure out which ones actually perform &mdash; without juggling five separate generation tools and a manual review process.</p>
+
+          <p class="case-label">Approach</p>
+          <p>Built a system integrating Higgsfield and Nano Banana Pro for image and video generation, served through FAL for inference, with a Telegram bot as the front end so the team can generate and review variations without leaving chat. A connected dashboard tracks performance across variations to surface what's actually winning.</p>
+
+          <p class="case-label">Result</p>
+          <p>One system to generate creative variations and see which ones are winning, instead of scattered generation tools and manual performance tracking.</p>
+
+          <div class="tag-row">
+            <span class="tag">Higgsfield</span>
+            <span class="tag">Nano Banana Pro</span>
+            <span class="tag">FAL</span>
+            <span class="tag">Telegram Bot</span>
+            <span class="tag">Content Generation</span>
+            <span class="tag">Performance Tracking</span>
+          </div>
+        </div>
+
+        <div class="featured-visual" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-titlebar">
+              <span class="mock-dot mock-dot-red"></span>
+              <span class="mock-dot mock-dot-amber"></span>
+              <span class="mock-dot mock-dot-green"></span>
+              <span class="mock-titlebar-label">creative-bot</span>
+            </div>
+            <div class="mock-body mock-chat-body">
+              <div class="chat-bubble chat-bubble-user">Generate 4 variations for the summer promo</div>
+              <div class="chat-bubble chat-bubble-bot">Generating with Higgsfield + Nano Banana Pro&hellip;</div>
+              <div class="content-grid">
+                <span class="content-thumb content-thumb-a"></span>
+                <span class="content-thumb content-thumb-b winning">
+                  <span class="winning-badge">Winning</span>
+                </span>
+                <span class="content-thumb content-thumb-c"></span>
+                <span class="content-thumb content-thumb-d"></span>
+              </div>
+            </div>
+          </div>
+          <p class="mock-caption">Illustrative bot &amp; dashboard preview</p>
+        </div>
+      </article>
+
       <!-- Secondary work -->
       <div class="case-grid">
 
         <article class="case reveal">
           <div class="case-meta">
-            <span class="case-index">03</span>
+            <span class="case-index">04</span>
             <span class="case-tag">Network Compliance</span>
           </div>
           <h3>Compliance Automation Framework</h3>
@@ -253,7 +305,7 @@
 
         <article class="case reveal">
           <div class="case-meta">
-            <span class="case-index">04</span>
+            <span class="case-index">05</span>
             <span class="case-tag">Reporting</span>
           </div>
           <h3>Reporting Automation</h3>
@@ -272,7 +324,7 @@
 
         <article class="case reveal">
           <div class="case-meta">
-            <span class="case-index">05</span>
+            <span class="case-index">06</span>
             <span class="case-tag">Dev Tooling</span>
           </div>
           <h3>AI-Assisted Development Pipeline</h3>
@@ -291,7 +343,7 @@
 
         <article class="case reveal">
           <div class="case-meta">
-            <span class="case-index">06</span>
+            <span class="case-index">07</span>
             <span class="case-tag">Operations</span>
           </div>
           <h3>Operational Dashboards &amp; Agent Workflows</h3>
@@ -341,6 +393,16 @@
             <span class="tag">SMS Automation</span>
             <span class="tag">Voice AI Agents</span>
             <span class="tag">Email Automation</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Content &amp; Creative AI</h3>
+          <div class="tag-row">
+            <span class="tag">Higgsfield</span>
+            <span class="tag">Nano Banana Pro</span>
+            <span class="tag">FAL</span>
+            <span class="tag">Telegram Bots</span>
+            <span class="tag">Content Generation</span>
           </div>
         </div>
         <div class="skill-group">
@@ -418,5 +480,6 @@
 </footer>
 
 <script src="theme.js"></script>
+<script src="protect.js"></script>
 </body>
 </html>
